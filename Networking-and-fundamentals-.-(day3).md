@@ -30,3 +30,9 @@ after the installation.
 5.same select desktop and select the DHCP . it will automatically updated the IP address.
 <img width="1920" height="1020" alt="Screenshot 2026-03-16 124709" src="https://github.com/user-attachments/assets/b6a8afda-73a6-43f4-ae5a-d755c8bc66bc" />
 6. and select the command prompt and use the command (ping (eg:198.168.1.2)).
+
+
+
+another example is tried by using switches.
+<img width="753" height="404" alt="Screenshot 2026-03-16 134204" src="https://github.com/user-attachments/assets/d95fc3f0-35b3-469f-8a3a-9ecd78cfd4cb" />
+is kind same process in which continue with same as followed. 
