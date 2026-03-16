@@ -1,0 +1,32 @@
+i had learned about the network functioning in systems and how it is connected with one another system.
+what is network?
+it is a group of devices connected  together to share data resources. eg:internet
+why network is important in CS?
+because most of the cyber attacks happen through the networks.
+types of network
+1.LAN-local area network
+2.MAN-metropoliant area network
+3.WAN-wide area network
+i have learned about the IP address- it means a device has a specific network (eg:198.168.1.1)
+IPv4 it's in a form of 32-bit address
+IPv6 it's in the form of 128-bit address, it almost provide unlimited address,(eg:2001:db8::1)
+public IP-used on the internet and private IP-used on the local network.
+MAC address - it means default IP address of the system.
+DNS-domain name system- it converts name into IP address.
+DHCP-Dynamic host configuration protocol. it's assign the ip address automatically.
+in networking what is TCP vs UDP ->TCP- reliable, connection-oriented. UDP-faster networking.
+ports and protocols are used to communicate with endpoints.
+and next started to setup the DHCP server in the system.by using cisco packet tracer application
+after the installation.
+<img width="1920" height="1080" alt="Screenshot 2026-03-16 124003" src="https://github.com/user-attachments/assets/d846571a-13f3-48e4-9127-8302f501a725" />
+ 1.In the first step i have selected the end devices and select and drag the server from that. 
+<img width="1920" height="1020" alt="Screenshot 2026-03-16 124034" src="https://github.com/user-attachments/assets/f5d0b02f-19e1-41f5-9cd9-fd4a1f52bc52" />
+2. select the laptop, pc or any option, drag to the logical area.
+<img width="1920" height="1020" alt="Screenshot 2026-03-16 124851" src="https://github.com/user-attachments/assets/087ad773-ec56-4779-b5c8-5a0dc615b9fd" />
+3.connect with the wire. by selecting connections.
+<img width="1920" height="1020" alt="Screenshot 2026-03-16 124434" src="https://github.com/user-attachments/assets/63c9ec51-d9b7-438c-ae19-9e3e1349cecb" />
+4.select the server. in that select desktop option and enter the IP address. 
+<img width="1920" height="1020" alt="Screenshot 2026-03-16 124544" src="https://github.com/user-attachments/assets/f6f1b0b9-c355-483c-86ea-b6fd5212bf2d" />
+5.same select desktop and select the DHCP . it will automatically updated the IP address.
+<img width="1920" height="1020" alt="Screenshot 2026-03-16 124709" src="https://github.com/user-attachments/assets/b6a8afda-73a6-43f4-ae5a-d755c8bc66bc" />
+6. and select the command prompt and use the command (ping (eg:198.168.1.2)).
