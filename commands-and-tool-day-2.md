@@ -1,4 +1,4 @@
-Day*  2
+
 It started with to use the virtual box and terminal by the basics command used in linux.
 I have learned about how to create the directory, root bin bash command and many processes by using command.
 I started with one tool of hacking is phishing tool to hack the application using the commands 
