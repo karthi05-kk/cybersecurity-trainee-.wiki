@@ -1,0 +1,1 @@
+I have solved some of the exercise in the portswigger application. and practiced the burpsuite methods of SQL injection. 
